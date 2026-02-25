@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LaneGuard Vision 🛡️
 ### Lane Detection & Lane Departure Warning System (ADAS Prototype)
 
@@ -45,3 +46,7 @@ LaneGuard Vision is a lightweight, CPU-optimized ADAS (Advanced Driver Assistanc
 ---
 **Resume Achievement Line:**
 *Developed a CPU-optimized Lane Detection and Lane Departure Warning System using OpenCV and a lightweight CNN, implementing hybrid perception logic and drift prediction with real-time web deployment capability, simulating ADAS edge perception systems.*
+=======
+# LaneGuard-Vision
+LaneGuard Vision is a CPU-optimized Lane Detection and Lane Departure Warning System built using OpenCV and a lightweight CNN. It detects lane boundaries, predicts vehicle drift, and triggers visual, text, and audio warnings in real time. The system demonstrates hybrid ADAS perception logic and edge AI optimization for low-resource environments.
+>>>>>>> d9ae41aa8a1bb27d85a39abb654e0dd99b20f971
