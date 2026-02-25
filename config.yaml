@@ -1,0 +1,24 @@
+# LaneGuard Vision Project Configuration
+
+# Video Processing Parameters
+frame_width: 640
+frame_height: 360
+frame_skip: 2
+
+# Classical CV Parameters
+canny_low: 50
+canny_high: 150
+hough_threshold: 50
+min_line_length: 40
+max_line_gap: 100
+
+# ADAS Warning Parameters
+drift_threshold: 0.1
+lane_center_tolerance: 30
+
+# Model Paths
+model_path: "models/drift_cnn.pth"
+
+# App Settings
+debug_mode: false
+performance_mode: true

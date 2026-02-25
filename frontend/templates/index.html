@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaneGuard Vision | AI ADAS</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="icon">🛡️</span>
+                <h1>LaneGuard <span>Vision</span></h1>
+            </div>
+            <div class="status-badge" id="system-status">System Standby</div>
+        </header>
+
+        <main>
+            <section class="video-container card">
+                <img id="video-feed" src="" alt="Video Feed" class="feed-placeholder">
+                <div class="overlay-ui">
+                    <div class="fps-counter">FPS: <span id="fps-val">0</span></div>
+                    <div class="drift-alert" id="drift-alert">LANE DEPARTURE WARNING</div>
+                </div>
+            </section>
+
+            <section class="controls-panel">
+                <div class="card control-card">
+                    <h3>Operation Mode</h3>
+                    <div class="button-group">
+                        <button id="webcam-btn" class="active">Webcam Feed</button>
+                        <button id="upload-btn">Upload Video</button>
+                    </div>
+                    <input type="file" id="file-input" hidden accept="video/*">
+                </div>
+
+                <div class="card telemetry-card">
+                    <h3>Telemetry Data</h3>
+                    <div class="telemetry-grid">
+                        <div class="telemetry-item">
+                            <label>Drift Status</label>
+                            <span id="drift-status">CENTER</span>
+                        </div>
+                        <div class="telemetry-item">
+                            <label>Offset</label>
+                            <span id="offset-val">0.00</span>
+                        </div>
+                        <div class="telemetry-item">
+                            <label>Confidence</label>
+                            <span id="confidence-val">98%</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card performance-card">
+                    <h3>ADAS Logic Optimization</h3>
+                    <div class="toggle-group">
+                        <label>Frame Skipping (2x)</label>
+                        <input type="checkbox" id="skip-toggle" checked>
+                    </div>
+                    <div class="toggle-group">
+                        <label>ROI Masking</label>
+                        <input type="checkbox" id="roi-toggle" checked>
+                    </div>
+                    <div class="toggle-group">
+                        <label>Low-End CPU Mode</label>
+                        <input type="checkbox" id="cpu-mode" checked>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 LaneGuard Vision • Edge AI ADAS Prototype</p>
+        </footer>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
